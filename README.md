@@ -21,3 +21,18 @@ This repository contains a simple static website for Ortiz & Sons Services. The 
 
 ## License
 Add a LICENSE file if you want to specify terms for reuse.
+
+## Development
+
+### Android Debug Bridge (ADB) Setup
+
+This project requires the Android Debug Bridge (ADB) for development and testing. A setup script is provided to automate the installation of the necessary tools.
+
+**To install ADB:**
+
+1.  Make sure you have `wget` and `unzip` installed.
+2.  Run the setup script:
+    ```bash
+    ./setup_adb.sh
+    ```
+This will download the Android SDK Platform-Tools, extract them into a `platform-tools` directory, and make the `adb` command available at `./platform-tools/adb`.
